@@ -1,6 +1,6 @@
 # Descargar YouTube a MP3
 
-Version actual: `1.0.0`
+Version actual: `1.0.1`
 
 Programa local para pegar un enlace de YouTube y descargar el audio como MP3.
 
